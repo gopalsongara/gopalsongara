@@ -1,132 +1,162 @@
-# Hey, I'm Gopal Songara 👋
+# 👋 Gopal Songara
 
-### Full Stack Developer | AI Engineer | Problem Solver
+```text
+   ██████╗  ██████╗ ██████╗  █████╗ ██╗
+  ██╔════╝ ██╔═══██╗██╔══██╗██╔══██╗██║
+  ██║  ███╗██║   ██║██████╔╝███████║██║
+  ██║   ██║██║   ██║██╔═══╝ ██╔══██║██║
+  ╚██████╔╝╚██████╔╝██║     ██║  ██║██║
+   ╚═════╝  ╚═════╝ ╚═╝     ╚═╝  ╚═╝╚═╝
 
-I build scalable web applications and intelligent AI-powered solutions.
+  > FULL STACK DEVELOPER | GENAI ENGINEER
+```
 
-I'm a Computer Science Engineering student passionate about building real-world products, designing backend systems, and integrating AI into modern applications.
+```yaml
+$ whoami
 
-I enjoy turning complex problems into simple, scalable, and user-friendly solutions.
+Name:          Gopal Songara
+Role:          Full Stack Developer
+Specialization: Generative AI & Backend Engineering
+Education:     B.Tech Computer Science Engineering
 
-- 🔭 Currently building **AI-powered applications and multi-agent systems**
-- 🌱 Learning **TypeScript, Advanced Backend Development, System Design & Cloud**
-- 💻 Working with **MERN Stack, LangGraph, RAG, Redis & Docker**
-- ☁️ Exploring **AWS, Microservices & Scalable Architectures**
-- 🧠 Practicing **Data Structures & Algorithms using Java**
-- 🎯 Goal: Build impactful products and grow as a software engineer.
-- 📫 Reach me at: **[Your Email]**
+$ cat about.txt
+
+I build scalable web applications and intelligent
+AI-powered products.
+
+Passionate about backend architecture, multi-agent
+systems, and solving real-world problems through code.
+
+$ current_focus
+
+- Advanced Backend Development
+- Generative AI (GenAI)
+- AI Agents & Multi-Agent Systems
+- Retrieval-Augmented Generation (RAG)
+- System Design & Cloud Architecture
+
+$ status
+
+Building:      indAI
+Learning:      TypeScript & System Design
+DSA:           Java
+Open to:       Internship & Collaboration
+```
+
+---
+
+## ⚡ Technical Arsenal
+
+**Frontend**
+
+- React.js
+- JavaScript
+- TypeScript
+- Redux Toolkit
+- Tailwind CSS
+- HTML5 & CSS3
+
+**Backend Engineering**
+
+- Node.js
+- Express.js
+- REST APIs
+- MongoDB & Mongoose
+- Redis
+- Socket.IO
+- Microservices
+
+**Generative AI (GenAI)**
+
+- LangChain
+- LangGraph
+- Retrieval-Augmented Generation (RAG)
+- AI Agents & Multi-Agent Systems
+- LLM Integration
+- Vector Databases
+- Qdrant
+- Prompt Engineering
+
+**Cloud & DevOps**
+
+- AWS (EC2, ECS, ECR, S3, CloudFront, ALB)
+- Docker
+- Git & GitHub
+- Linux
+- Nginx
+- CI/CD Fundamentals
+
+**Programming Languages**
+
+- JavaScript
+- TypeScript
+- Java
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🤖 indAI — AI-Powered Intelligent Assistant
-An intelligent AI assistant powered by multi-agent architecture.
+### 01. indAI — Intelligent AI Assistant
+
+A multi-agent AI platform designed to handle different tasks through specialized AI agents.
 
 - Multi-agent orchestration using LangGraph
-- Specialized AI agents for coding, PDF, PPT, image analysis and web search
-- Retrieval-Augmented Generation (RAG)
+- RAG-based knowledge retrieval
+- AI coding, PDF, PPT and image analysis agents
+- Web search integration
 - Redis-based rate limiting
-- Razorpay integration with credit-based billing
-- AWS deployment using ECS, ECR, S3, CloudFront and ALB
+- Razorpay credit-based billing
+- AWS cloud deployment
 
-**Tech:** React, Node.js, Express.js, MongoDB, LangGraph, Python, Redis, Qdrant, Docker, AWS
+**Stack:** React, Node.js, Express, MongoDB, LangGraph, Redis, Qdrant, Docker, AWS
 
-### 🎵 MelodyPlay — Music Streaming Application
-A modern music streaming platform with a responsive interface.
+### 02. SafeYourWeb — AI Security Assistant
 
+An AI-powered cybersecurity assistant with knowledge-based responses.
+
+- RAG-based chatbot
+- Semantic search
+- Qdrant vector database
+- Knowledge ingestion pipeline
+- Backend API architecture
+
+**Stack:** Node.js, Express, MongoDB, Qdrant, LangChain, Ollama
+
+### 03. MelodyPlay — Music Streaming Platform
+
+A full-stack music streaming application.
+
+- Responsive music player interface
+- Music discovery and API integration
+- Backend REST APIs
 - Full-stack application architecture
-- Music discovery and streaming integration
-- REST API integration
-- Responsive user interface
 
-**Tech:** React, Node.js, Express.js, MongoDB, Tailwind CSS
-
-### 🛡️ SafeYourWeb — AI Security Assistant
-An AI-powered chatbot designed to assist users with cybersecurity-related queries.
-
-- Knowledge-based chatbot using RAG
-- Vector search with Qdrant
-- Semantic embeddings
-- Backend API development
-
-**Tech:** Node.js, Express.js, MongoDB, Qdrant, LangChain, Ollama
+**Stack:** React, Node.js, Express, MongoDB, Tailwind CSS
 
 ---
 
-## 💻 Tech Stack
+## 📈 GitHub Analytics
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=gopalsongara&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=gopalsongara\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gopalsongara&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gopalsongara\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-### Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### AI & Machine Learning
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
-
-**Areas:** LangGraph, RAG, AI Agents, Vector Databases, LLM Integration, Prompt Engineering
-
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### Programming Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=gopalsongara&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=gopalsongara\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
-## 📊 GitHub Statistics
+## 🤝 Let's Connect
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gopalsongara&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gopalsongara&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=gopalsongara&theme=tokyonight&hide_border=true" />
-</p>
+- GitHub: [https://github.com/gopalsongara](https://github.com/gopalsongara)
+- LinkedIn: YOUR_LINKEDIN_URL
+- Email: YOUR_EMAIL
 
 ---
 
-## 🤝 Connect With Me
+```text
+$ echo "Thanks for visiting my profile!"
 
-<p align="left">
-  <a href="https://github.com/gopalsongara">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+Building products.
+Solving problems.
+Learning every day.
 
----
-
-<p align="center">
-  <b>Building. Learning. Improving. Repeating. 🚀</b>
-</p>
-
-<p align="center">
-  Thanks for visiting my profile!
-</p>
+> EXECUTION OVER EXCUSES 🚀
+```
